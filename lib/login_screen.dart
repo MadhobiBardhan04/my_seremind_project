@@ -1,6 +1,5 @@
 import 'package:flutter/material.dart';
 import 'package:firebase_auth/firebase_auth.dart';
-import 'hello_screen.dart';
 
 class LoginScreen extends StatefulWidget {
   const LoginScreen({super.key});
@@ -30,10 +29,11 @@ class _LoginScreenState extends State<LoginScreen> {
 
       if (!mounted) return;
 
-      Navigator.pushReplacement(
-        context,
-        MaterialPageRoute(builder: (_) => const HelloScreen()),
-      );
+      //Navigator.pushReplacement(
+        //context,
+        //MaterialPageRoute(builder: (_) => const HelloScreen()),
+      //);
+
     } on FirebaseAuthException catch (e) {
       if (!mounted) return;
 
