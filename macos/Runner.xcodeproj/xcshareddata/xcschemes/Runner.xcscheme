@@ -15,7 +15,11 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "33CC10EC2044A3C60003C045"
+<<<<<<< HEAD
                BuildableName = "my_first_app.app"
+=======
+               BuildableName = "lab_1.app"
+>>>>>>> 355f19ce8a29c44ce2aaf6229e836889162c8ab5
                BlueprintName = "Runner"
                ReferencedContainer = "container:Runner.xcodeproj">
             </BuildableReference>
@@ -31,7 +35,11 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "33CC10EC2044A3C60003C045"
+<<<<<<< HEAD
             BuildableName = "my_first_app.app"
+=======
+            BuildableName = "lab_1.app"
+>>>>>>> 355f19ce8a29c44ce2aaf6229e836889162c8ab5
             BlueprintName = "Runner"
             ReferencedContainer = "container:Runner.xcodeproj">
          </BuildableReference>
@@ -66,7 +74,11 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "33CC10EC2044A3C60003C045"
+<<<<<<< HEAD
             BuildableName = "my_first_app.app"
+=======
+            BuildableName = "lab_1.app"
+>>>>>>> 355f19ce8a29c44ce2aaf6229e836889162c8ab5
             BlueprintName = "Runner"
             ReferencedContainer = "container:Runner.xcodeproj">
          </BuildableReference>
@@ -83,7 +95,11 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "33CC10EC2044A3C60003C045"
+<<<<<<< HEAD
             BuildableName = "my_first_app.app"
+=======
+            BuildableName = "lab_1.app"
+>>>>>>> 355f19ce8a29c44ce2aaf6229e836889162c8ab5
             BlueprintName = "Runner"
             ReferencedContainer = "container:Runner.xcodeproj">
          </BuildableReference>
