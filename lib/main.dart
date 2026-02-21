@@ -1,15 +1,3 @@
-<<<<<<< HEAD
-
-import 'package:flutter/material.dart';
-import 'home.dart';
-void main() {
-  runApp(const MyApp());
-}
-
-class MyApp extends StatelessWidget {
-  const MyApp({super.key});
-
-=======
 import 'package:flutter/material.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'firebase_options.dart';
@@ -22,37 +10,23 @@ void main() async {
     options: DefaultFirebaseOptions.currentPlatform,
   );
 
-  runApp(const FlutterApp());
+  runApp(const MyApp());
 }
 
-class FlutterApp extends StatelessWidget {
-  const FlutterApp({super.key});
->>>>>>> 355f19ce8a29c44ce2aaf6229e836889162c8ab5
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
-<<<<<<< HEAD
-      debugShowCheckedModeBanner: false,
-      title: 'Flutter Demo',
-      theme: ThemeData(
-        colorScheme: .fromSeed(seedColor: Colors.deepPurple),
-      ),
-      home: HomePage()
-
-=======
-      title: "FlutterApp",
+      title: 'FlutterApp',
       debugShowCheckedModeBanner: false,
       theme: ThemeData(
-        primarySwatch: Colors.blue,
+        colorScheme: ColorScheme.fromSeed(seedColor: Colors.deepPurple),
+        useMaterial3: true,
       ),
-      home: SplashScreen(),
->>>>>>> 355f19ce8a29c44ce2aaf6229e836889162c8ab5
+      home: const SplashScreen(),
     );
   }
 }
 
-<<<<<<< HEAD
-=======
-
->>>>>>> 355f19ce8a29c44ce2aaf6229e836889162c8ab5

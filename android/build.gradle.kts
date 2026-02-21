@@ -1,7 +1,4 @@
-<<<<<<< HEAD
-=======
 
->>>>>>> 355f19ce8a29c44ce2aaf6229e836889162c8ab5
 allprojects {
     repositories {
         google()
